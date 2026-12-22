@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="accent">#ff3b6fd9</color>
+    <color name="accent_dim">#ff1a2b49</color>
+    <color name="accent_light">#ff8cb4ff</color>
+    <color name="accent_pressed">#ff2f5cbe</color>
+    <color name="bg">#ff0a101c</color>
+    <color name="bg_end">#ff101b2e</color>
+    <color name="danger">#ffc8424f</color>
+    <color name="danger_dim">#ff2c1c22</color>
+    <color name="danger_light">#fff0808a</color>
+    <color name="danger_pressed">#ffac3542</color>
+    <color name="danger_stroke">#ff4b2a31</color>
+    <color name="danger_text">#ffff8a93</color>
+    <color name="divider">#ff223049</color>
+    <color name="icon_background">#ff0a101c</color>
+    <color name="stroke">#ff263550</color>
+    <color name="success">#ff43d18b</color>
+    <color name="success_stroke">#ff276246</color>
+    <color name="success_surface">#ff142f25</color>
+    <color name="surface">#ff141e30</color>
+    <color name="surface_disabled">#ff121b2b</color>
+    <color name="surface_pressed">#ff1b2941</color>
+    <color name="text_muted">#ff8292ae</color>
+    <color name="text_primary">#fff2f5fb</color>
+    <color name="text_secondary">#ff9aa9c2</color>
+    <color name="warning">#fff5b544</color>
+    <color name="warning_stroke">#ff5a4721</color>
+    <color name="warning_surface">#ff292316</color>
+    <color name="warning_text">#fff2cd88</color>
+    <color name="white">#ffffffff</color>
+</resources>

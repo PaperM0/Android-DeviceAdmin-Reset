@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="activation_unavailable_message">当前系统没有可处理设备管理器授权请求的界面。请更换系统或联系设备厂商。</string>
+    <string name="activation_unavailable_title">无法打开系统授权页</string>
+    <string name="admin_add_explanation">激活后，本应用将获得 wipe-data 策略，可在您确认后执行恢复出厂设置。激活本身不会清除任何数据。</string>
+    <string name="admin_description">允许「设备管理控制台」获得设备管理员权限，包括在您确认后恢复出厂设置。</string>
+    <string name="admin_label">设备管理控制台</string>
+    <string name="app_name">设备管理控制台</string>
+    <string name="badge_active">已激活</string>
+    <string name="badge_checking">检测中</string>
+    <string name="badge_inactive">未激活</string>
+    <string name="btn_activate">1 激活设备管理器</string>
+    <string name="btn_activate_done">1 设备管理器已激活</string>
+    <string name="btn_check">2 检查设备管理器状态</string>
+    <string name="btn_reset">3 恢复出厂设置</string>
+    <string name="check_dialog_title">检查结果</string>
+    <string name="check_message">"设备管理员：%1$s
+设备所有者：%2$s
+恢复策略：wipe-data 已声明
+系统版本：Android %3$s（API %4$d）
+
+%5$s"</string>
+    <string name="check_not_ready">设备管理器尚未激活。请先点击「1 激活设备管理器」，完成系统授权后再检查。</string>
+    <string name="check_ready">状态正常，恢复出厂设置按钮可用。</string>
+    <string name="dialog_cancel">取消</string>
+    <string name="dialog_go_activate">去激活</string>
+    <string name="dialog_ok">知道了</string>
+    <string name="disable_warning">停用设备管理器后，本应用将无法再执行恢复出厂设置。确定要停用吗？</string>
+    <string name="footer">"传统设备管理员模式 · targetSdk 33
+此操作无法撤销，请仅在自有或获授权的设备上使用。"</string>
+    <string name="header_subtitle">设备策略控制台 · DevicePolicyManager</string>
+    <string name="hint_activate">打开系统授权页，确认后即可获得设备管理员权限。</string>
+    <string name="hint_check">重新读取系统状态，并查看当前权限详情。</string>
+    <string name="intro_body">通过 Android 系统设备管理器执行安全操作。请仅在您拥有或明确获授权管理的设备上使用。</string>
+    <string name="intro_title">本机安全管理</string>
+    <string name="not_active_dialog_message">恢复出厂设置需要设备管理员权限。请先完成激活，再执行恢复操作。</string>
+    <string name="not_active_dialog_title">尚未激活设备管理器</string>
+    <string name="reset_confirm">确认恢复</string>
+    <string name="reset_dialog_message">"这会立即清除本机上的所有数据，包括账户、照片、应用和设置。
+
+恢复完成后设备将重启，数据无法找回。确定要继续吗？"</string>
+    <string name="reset_dialog_title">恢复出厂设置？</string>
+    <string name="reset_failed_message">"系统拒绝执行恢复出厂设置。
+
+错误信息：%1$s
+
+请确认设备管理器仍处于激活状态；部分厂商 ROM 或多用户、工作资料环境会限制此操作。"</string>
+    <string name="reset_failed_title">无法恢复出厂设置</string>
+    <string name="reset_hint_active">将先弹出二次确认，确认后才会执行恢复出厂设置。</string>
+    <string name="reset_hint_inactive">需先激活设备管理器</string>
+    <string name="section_actions">操作</string>
+    <string name="status_active">设备管理器已激活</string>
+    <string name="status_checking">正在检查…</string>
+    <string name="status_detail_active">已获得 wipe-data 策略，可提交恢复出厂设置请求。</string>
+    <string name="status_detail_inactive">尚未获得设备管理员权限。请先点击「激活设备管理器」并在系统页面中确认。</string>
+    <string name="status_detail_owner">应用以设备所有者身份运行，可直接执行设备级恢复操作。</string>
+    <string name="status_inactive">设备管理器未激活</string>
+    <string name="status_meta_format">%1$s · Android %2$s（API %3$d）</string>
+    <string name="status_section">当前状态</string>
+    <string name="toast_activation_result_off">尚未激活设备管理器</string>
+    <string name="toast_activation_result_on">激活成功，可以执行恢复操作</string>
+    <string name="toast_admin_disabled">设备管理器已停用</string>
+    <string name="toast_admin_enabled">设备管理器已激活</string>
+    <string name="toast_already_active">设备管理器已经处于激活状态</string>
+    <string name="toast_reset_submitted">已提交恢复出厂设置请求…</string>
+    <string name="value_no">否</string>
+    <string name="value_no_legacy">否（传统设备管理员模式）</string>
+    <string name="value_yes">是</string>
+    <string name="warning_body">恢复出厂设置会永久清除本机全部数据，且无法撤销。操作前请务必备份重要资料。</string>
+    <string name="warning_mark">!</string>
+</resources>

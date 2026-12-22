@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <item type="id" name="btnActivate" />
+    <item type="id" name="btnCheck" />
+    <item type="id" name="btnReset" />
+    <item type="id" name="content" />
+    <item type="id" name="resetHint" />
+    <item type="id" name="root" />
+    <item type="id" name="statusBadge" />
+    <item type="id" name="statusDetail" />
+    <item type="id" name="statusDot" />
+    <item type="id" name="statusMeta" />
+    <item type="id" name="statusTitle" />
+</resources>
